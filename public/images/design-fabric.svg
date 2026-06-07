@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="dg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#151515"/>
+      <stop offset="100%" style="stop-color:#0A0A0A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#dg)"/><pattern id="fabric" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#1a1a1a"/><line x1="0" y1="4" x2="8" y2="4" stroke="#222" stroke-width="0.5"/><line x1="4" y1="0" x2="4" y2="8" stroke="#222" stroke-width="0.5"/></pattern><rect x="50" y="50" width="300" height="300" rx="20" fill="url(#fabric)"/><text x="200" y="370" text-anchor="middle" fill="#D4AF37" opacity="0.5" font-size="12">Premium Fabric</text></svg>

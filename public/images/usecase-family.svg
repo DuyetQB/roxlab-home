@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="uc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#064e3b"/>
+      <stop offset="100%" style="stop-color:#022c22"/>
+    </linearGradient>
+    <radialGradient id="ucGlow" cx="70%" cy="60%" r="50%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#uc)"/>
+  <rect width="800" height="600" fill="url(#ucGlow)"/>
+  <rect x="480" y="240" width="120" height="210" rx="25" fill="#1a1a1a" opacity="0.8"/>
+  <rect x="484" y="240" width="112.00000000000001" height="24" rx="8" fill="#888" opacity="0.5"/>
+  <circle cx="540" cy="420" r="4" fill="#D4AF37" opacity="0.7"/>
+  <text x="64" y="510" fill="#F5F5F5" font-family="Georgia,serif" font-size="32" opacity="0.9">Family</text>
+</svg>
