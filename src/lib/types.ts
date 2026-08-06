@@ -56,6 +56,7 @@ export interface VoiceProfile {
   languageLabel: string;
   avatarGradient: string;
   initials: string;
+  audioSrc: string;
 }
 
 export interface ConversationExample {

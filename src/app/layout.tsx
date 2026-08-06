@@ -1,22 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Manrope } from "next/font/google";
 import { ProductJsonLd } from "@/components/seo/ProductJsonLd";
 import { Providers } from "@/components/layout/Providers";
+import "./fonts.css";
 import "./globals.css";
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin", "vietnamese"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
-
-const manrope = Manrope({
-  variable: "--font-manrope",
-  subsets: ["latin", "vietnamese"],
-  weight: ["700", "800"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://roxlab.home"),
@@ -81,11 +67,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="vi"
-      className={`${inter.variable} ${manrope.variable} h-full`}
-      suppressHydrationWarning
-    >
+    <html lang="vi" className="h-full" suppressHydrationWarning>
       <body className="min-h-full antialiased bg-deep-black">
         <ProductJsonLd />
         <Providers>{children}</Providers>

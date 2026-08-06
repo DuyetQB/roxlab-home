@@ -9,7 +9,7 @@ export const vi: Translations = {
     smartHome: "Nhà thông minh",
     compare: "So sánh",
     faq: "Hỏi đáp",
-    buyNow: "Mua ngay — $299",
+    buyNow: "Mua ngay — $99",
     openMenu: "Mở menu",
     closeMenu: "Đóng menu",
     cart: "Giỏ hàng",
@@ -27,7 +27,7 @@ export const vi: Translations = {
       "Hội Thoại Tự Nhiên",
       "Điều Khiển Nhà Thông Minh",
     ],
-    buyNow: "Mua Ngay — $299",
+    buyNow: "Mua Ngay — $99",
     hearVoices: "Nghe Thử Giọng Nói",
   },
   design: {
@@ -41,9 +41,9 @@ export const vi: Translations = {
           "Lớp vải dệt trong suốt âm thanh, mang lại cảm giác sang trọng như chính âm thanh nó tạo ra.",
       },
       {
-        title: "Khung Nhôm",
+        title: "Vỏ Nhựa Cao Cấp",
         description:
-          "Vỏ nhôm gia công chính xác, đảm bảo độ bền cấu trúc và quản lý nhiệt hiệu quả.",
+          "Vỏ nhựa matt nhẹ và bền — hoàn thiện tinh tế, mang lại vẻ ngoài hiện đại, sạch sẽ.",
       },
       {
         title: "Thiết Kế Tối Giản",
@@ -269,7 +269,7 @@ export const vi: Translations = {
         label: "Kích thước",
         value: '160 × 160 × 180 mm (6.3" × 6.3" × 7.1")',
       },
-      weight: { label: "Trọng lượng", value: "1.1 kg (2.4 lbs)" },
+      weight: { label: "Trọng lượng", value: "300 g" },
       connectivity: {
         label: "Kết nối",
         value: "Bluetooth 5.4 · WiFi 6 · USB-C",
@@ -300,7 +300,7 @@ export const vi: Translations = {
       },
       powerInput: {
         label: "Nguồn điện",
-        value: "100–240V AC · 50/60 Hz",
+        value: "5V DC",
       },
     },
   },

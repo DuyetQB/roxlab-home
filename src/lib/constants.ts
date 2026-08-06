@@ -14,10 +14,13 @@ import type {
 
 export const PRODUCT_IMAGE = "/images/product-hero.png";
 
+export const ORDER_URL =
+  "https://www.facebook.com/profile.php?id=61582862770678";
+
 export const PRODUCT = {
   id: "roxlab-home",
   name: "RoxLab Home",
-  price: 299,
+  price: 99,
   badge: "🇻🇳 Made For Vietnamese Homes",
   headline: "Speak Naturally. In Vietnamese or English.",
   tagline:
@@ -52,9 +55,9 @@ export const DESIGN_HIGHLIGHTS = [
     image: "/images/design-fabric.svg",
   },
   {
-    title: "Aluminum Frame",
+    title: "Premium Plastic Casing",
     description:
-      "Precision-machined aluminum enclosure for structural integrity and thermal management.",
+      "Lightweight matte plastic enclosure — durable, refined, and finished for a clean modern look.",
     image: "/images/design-aluminum.svg",
   },
   {
@@ -106,6 +109,7 @@ export const VIETNAMESE_VOICES: VoiceProfile[] = [
     languageLabel: "Tiếng Việt",
     avatarGradient: "from-rose-500/80 to-pink-600/80",
     initials: "Li",
+    audioSrc: "/audio/voices/linh.mp3",
   },
   {
     id: "mai",
@@ -115,6 +119,7 @@ export const VIETNAMESE_VOICES: VoiceProfile[] = [
     languageLabel: "Tiếng Việt",
     avatarGradient: "from-violet-500/80 to-purple-600/80",
     initials: "Ma",
+    audioSrc: "/audio/voices/mai.mp3",
   },
   {
     id: "an",
@@ -124,6 +129,7 @@ export const VIETNAMESE_VOICES: VoiceProfile[] = [
     languageLabel: "Tiếng Việt",
     avatarGradient: "from-sky-500/80 to-blue-600/80",
     initials: "An",
+    audioSrc: "/audio/voices/an.mp3",
   },
   {
     id: "huy",
@@ -133,6 +139,7 @@ export const VIETNAMESE_VOICES: VoiceProfile[] = [
     languageLabel: "Tiếng Việt",
     avatarGradient: "from-amber-600/80 to-orange-700/80",
     initials: "Hu",
+    audioSrc: "/audio/voices/huy.mp3",
   },
 ];
 
@@ -145,6 +152,7 @@ export const ENGLISH_VOICES: VoiceProfile[] = [
     languageLabel: "English",
     avatarGradient: "from-emerald-500/80 to-teal-600/80",
     initials: "Em",
+    audioSrc: "/audio/voices/emma.mp3",
   },
   {
     id: "sophia",
@@ -154,6 +162,7 @@ export const ENGLISH_VOICES: VoiceProfile[] = [
     languageLabel: "English",
     avatarGradient: "from-indigo-500/80 to-blue-600/80",
     initials: "So",
+    audioSrc: "/audio/voices/sophia.mp3",
   },
   {
     id: "james",
@@ -163,6 +172,7 @@ export const ENGLISH_VOICES: VoiceProfile[] = [
     languageLabel: "English",
     avatarGradient: "from-slate-500/80 to-zinc-600/80",
     initials: "Ja",
+    audioSrc: "/audio/voices/james.mp3",
   },
   {
     id: "alex",
@@ -172,6 +182,7 @@ export const ENGLISH_VOICES: VoiceProfile[] = [
     languageLabel: "English",
     avatarGradient: "from-cyan-500/80 to-sky-600/80",
     initials: "Al",
+    audioSrc: "/audio/voices/alex.mp3",
   },
 ];
 
@@ -362,7 +373,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 
 export const SPECIFICATIONS: SpecItem[] = [
   { label: "Dimensions", value: '6.3" × 6.3" × 7.1" (160 × 160 × 180 mm)' },
-  { label: "Weight", value: "2.4 lbs (1.1 kg)" },
+  { label: "Weight", value: "300 g" },
   { label: "Connectivity", value: "Bluetooth 5.4 · WiFi 6 · USB-C" },
   { label: "Voice Assistant", value: "Vietnamese & English · Bilingual · On-device processing" },
   { label: "Multi-Room Audio", value: "Up to 12 speakers synchronized" },

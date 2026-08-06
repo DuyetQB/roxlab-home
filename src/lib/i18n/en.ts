@@ -9,7 +9,7 @@ export const en: Translations = {
     smartHome: "Smart Home",
     compare: "Compare",
     faq: "FAQ",
-    buyNow: "Buy Now — $299",
+    buyNow: "Buy Now — $99",
     openMenu: "Open menu",
     closeMenu: "Close menu",
     cart: "Shopping cart",
@@ -27,7 +27,7 @@ export const en: Translations = {
       "Natural Conversations",
       "Smart Home Control",
     ],
-    buyNow: "Buy Now — $299",
+    buyNow: "Buy Now — $99",
     hearVoices: "Hear The Voices",
   },
   design: {
@@ -41,9 +41,9 @@ export const en: Translations = {
           "Acoustically transparent woven fabric that feels as luxurious as it sounds.",
       },
       {
-        title: "Aluminum Frame",
+        title: "Premium Plastic Casing",
         description:
-          "Precision-machined aluminum enclosure for structural integrity and thermal management.",
+          "Lightweight matte plastic enclosure — durable, refined, and finished for a clean modern look.",
       },
       {
         title: "Minimalist Design",
@@ -269,7 +269,7 @@ export const en: Translations = {
         label: "Dimensions",
         value: '6.3" × 6.3" × 7.1" (160 × 160 × 180 mm)',
       },
-      weight: { label: "Weight", value: "2.4 lbs (1.1 kg)" },
+      weight: { label: "Weight", value: "300 g" },
       connectivity: {
         label: "Connectivity",
         value: "Bluetooth 5.4 · WiFi 6 · USB-C",

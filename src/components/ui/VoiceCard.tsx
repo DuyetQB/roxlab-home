@@ -2,8 +2,13 @@
 
 import { motion } from "framer-motion";
 import { Pause, Play } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { VoiceProfile } from "@/lib/types";
+import {
+  playVoiceSample,
+  stopVoiceSample,
+  subscribeVoiceStop,
+} from "@/lib/voicePlayer";
 import { VoiceWaveform } from "./VoiceWaveform";
 
 interface VoiceCardProps {
@@ -20,6 +25,25 @@ export function VoiceCard({
   playingLabel,
 }: VoiceCardProps) {
   const [isPlaying, setIsPlaying] = useState(false);
+
+  useEffect(() => {
+    return subscribeVoiceStop(voice.id, () => setIsPlaying(false));
+  }, [voice.id]);
+
+  useEffect(() => {
+    return () => stopVoiceSample(voice.id);
+  }, [voice.id]);
+
+  const handleToggle = async () => {
+    if (isPlaying) {
+      stopVoiceSample(voice.id);
+      setIsPlaying(false);
+      return;
+    }
+
+    const started = await playVoiceSample(voice.id, voice.audioSrc);
+    setIsPlaying(started);
+  };
 
   return (
     <motion.div
@@ -43,10 +67,13 @@ export function VoiceCard({
       <VoiceWaveform isPlaying={isPlaying} className="mb-5" />
 
       <button
-        onClick={() => setIsPlaying((prev) => !prev)}
+        type="button"
+        onClick={handleToggle}
         className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium border border-soft-white/10 hover:border-premium-gold/30 hover:bg-premium-gold/5 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-premium-gold"
         aria-label={
-          isPlaying ? `${playingLabel} ${voice.name}` : `${playLabel} ${voice.name}`
+          isPlaying
+            ? `${playingLabel} ${voice.name}`
+            : `${playLabel} ${voice.name}`
         }
         aria-pressed={isPlaying}
       >

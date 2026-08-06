@@ -4,5 +4,14 @@
       <stop offset="0%" style="stop-color:#151515"/>
       <stop offset="100%" style="stop-color:#0A0A0A"/>
     </linearGradient>
+    <linearGradient id="plastic" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8e8e8"/>
+      <stop offset="50%" style="stop-color:#cfcfcf"/>
+      <stop offset="100%" style="stop-color:#a8a8a8"/>
+    </linearGradient>
   </defs>
-  <rect width="400" height="400" fill="url(#dg)"/><rect x="100" y="80" width="200" height="40" rx="4" fill="url(#metal)" /><rect x="80" y="140" width="240" height="60" rx="4" fill="#333"/><line x1="120" y1="160" x2="280" y2="160" stroke="#D4AF37" stroke-width="0.5" opacity="0.5"/><text x="200" y="370" text-anchor="middle" fill="#D4AF37" opacity="0.5" font-size="12">Aluminum Frame</text></svg>
+  <rect width="400" height="400" fill="url(#dg)"/>
+  <rect x="120" y="70" width="160" height="240" rx="36" fill="url(#plastic)"/>
+  <rect x="155" y="100" width="90" height="50" rx="8" fill="#d0d0d0" opacity="0.7"/>
+  <text x="200" y="370" text-anchor="middle" fill="#D4AF37" opacity="0.5" font-size="12">Plastic Casing</text>
+</svg>

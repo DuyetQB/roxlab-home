@@ -4,14 +4,15 @@ import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { Button } from "@/components/ui/Button";
-import { useCart } from "@/context/CartContext";
 import { useLanguage } from "@/context/LanguageContext";
-import { PRODUCT } from "@/lib/constants";
+import { ORDER_URL, PRODUCT } from "@/lib/constants";
 
 export function PricingSection() {
-  const { addItem } = useCart();
   const { t } = useLanguage();
 
+  const handleOrder = () => {
+    window.open(ORDER_URL, "_blank", "noopener,noreferrer");
+  };
   return (
     <AnimatedSection
       id="pricing"
@@ -64,7 +65,7 @@ export function PricingSection() {
             variant="primary"
             size="lg"
             className="w-full"
-            onClick={() => addItem()}
+            onClick={handleOrder}
           >
             {t.pricing.orderNow}
           </Button>
